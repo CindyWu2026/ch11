@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Tile
+comment1.params=letter\ value
+comment1.target=Tile(char,\ int)
+comment2.params=
+comment2.target=void\ printTile()
+comment3.params=
+comment3.target=char\ getLetter()
+comment4.params=
+comment4.target=int\ getValue()
+comment5.params=letter
+comment5.target=void\ setLetter(char)
+comment6.params=value
+comment6.target=void\ setValue(int)
+comment7.params=
+comment7.target=java.lang.String\ toString()
+comment8.params=tile1
+comment8.target=boolean\ equals(Tile)
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10
